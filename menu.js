@@ -91,7 +91,9 @@ var MENUS = [
      {t:"Nómina Personal UECECH", url:"nomina.html"},
      {t:"Control de asistencia", url:"control-asistencia.html"}]},
    {t:"Correos Institucionales", url:"#"},
-   {t:"Informe Económico", url:"informe-economico.html"}]},
+   {t:"Informe Económico", items:[
+     {t:"Planta Central", url:"informe-economico.html"},
+     {t:"Sede La Primavera", url:"informe-economico-primavera.html"}]}]},
  {t:"Acompañamiento", items:[
    {t:"Momentos Cívicos", url:"momentos-civicos.html"},
    {t:"Brigadas Padres de Familia", url:"brigadas-padres.html"},
